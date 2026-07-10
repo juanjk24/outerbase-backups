@@ -1,0 +1,21 @@
+{
+  "name": "outerbase-backups",
+  "version": "1.0.0",
+  "description": "Generate SQL files from OuterBase Studio Local Queries.",
+  "main": "index.js",
+  "bin": {
+    "ob-backup": "./index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "backup": "node ./index.js"
+  },
+  "keywords": ["outerbase", "backup", "sql", "local queries"],
+  "author": "@juanjk24 <juanjkuellar24@gmail.com>",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
