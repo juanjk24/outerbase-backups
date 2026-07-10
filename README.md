@@ -17,7 +17,7 @@ npm install
 2. Para usarlo como comando global/local de consola, vincula el paquete:
 
 ```bash
-npm link --global
+npm link
 ```
 
 Con eso podras ejecutar el comando:
