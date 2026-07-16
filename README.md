@@ -1,6 +1,6 @@
 # outerbase-backups
 
-CLI para exportar archivos (SQL) de consultas locales de Outerbase.
+CLI para exportar archivos (SQL) de las consultas locales de Outerbase.
 
 ## Requisitos
 
